@@ -1,11 +1,15 @@
 # DeFi Staking dApp
 
-Foundry (Solidity) এবং React + wagmi + Tailwind CSS দিয়ে তৈরি একটি বেসিক DeFi Staking dApp।
+Foundry + solidity + React + wagmi + Tailwind CSS == simple DeFi Staking dApp।
 
-## প্রজেক্ট চালানোর নিয়ম
+## Rules to deploy.
 
 ### ১. Smart Contracts (Foundry)
 ```bash
 cd contracts
 forge install OpenZeppelin/openzeppelin-contracts --no-commit
 forge test
+anvil 
+npm install 
+npm build
+npm run dev
